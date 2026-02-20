@@ -6,7 +6,7 @@
         {
             InitializeComponent();
 
-            MainPage = new ContactPage();
+            MainPage = new NavigationPage (new ContactPage());
         }
     }
 }

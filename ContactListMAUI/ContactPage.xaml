@@ -22,13 +22,14 @@
                       FontAttributes="Bold" 
                       TextColor="AntiqueWhite" 
                       BackgroundColor="Gray" 
-                      Text="{Binding GroupName}"/>
+                      Padding="20, 5, 0, 5"
+                      Text="{Binding FirstLetter}"/>
                 </DataTemplate>
             </CollectionView.GroupHeaderTemplate>
             <CollectionView.ItemTemplate>
                 <DataTemplate>
                     <VerticalStackLayout Margin="20" Padding="10" >
-                        <Image HeightRequest="60" WidthRequest="60" Source="{Binding ImageName}"/>
+                        <Image HeightRequest="60" WidthRequest="60" Source="{Binding Image}"/>
                         <Label FontSize="Medium" Text="{Binding Name}" HorizontalOptions="Center"/>
                     </VerticalStackLayout>
                 </DataTemplate>
